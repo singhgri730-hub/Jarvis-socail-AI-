@@ -1,0 +1,832 @@
+[
+  {
+    "id": "exec_bb4b2a6c9a28",
+    "workflowId": "wf_instagram_reel_agent",
+    "workflowName": "Instagram Reel Autonomous Agent Pipeline",
+    "triggerType": "manual",
+    "status": "running",
+    "startedAt": "2026-12-04T01:55:28.793Z",
+    "variables": {},
+    "nodeResults": {
+      "node_trigger_1": {
+        "nodeId": "node_trigger_1",
+        "nodeName": "Manual Trigger",
+        "nodeType": "manual_trigger",
+        "status": "success",
+        "startedAt": "2026-12-04T01:55:28.795Z",
+        "attempts": 1,
+        "input": {},
+        "finishedAt": "2026-12-04T01:55:28.795Z",
+        "durationMs": 0,
+        "output": {
+          "topic": "Interstellar 10th Anniversary IMAX Re-release",
+          "platform": "instagram",
+          "audience": "sci-fi cinema enthusiasts",
+          "approved": true,
+          "_trigger": {
+            "type": "manual_trigger",
+            "triggeredAt": "2026-12-04T01:55:28.795Z"
+          }
+        }
+      }
+    },
+    "logs": [
+      {
+        "id": "log_ec4bf6e00a",
+        "timestamp": "2026-12-04T01:55:28.793Z",
+        "level": "info",
+        "message": "Started workflow \"Instagram Reel Autonomous Agent Pipeline\" (manual)."
+      },
+      {
+        "id": "log_76e97f5936",
+        "timestamp": "2026-12-04T01:55:28.795Z",
+        "level": "info",
+        "nodeId": "node_trigger_1",
+        "nodeName": "Manual Trigger",
+        "message": "Executing \"Manual Trigger\" (manual_trigger)..."
+      },
+      {
+        "id": "log_ea8b0f06d8",
+        "timestamp": "2026-12-04T01:55:28.796Z",
+        "level": "success",
+        "nodeId": "node_trigger_1",
+        "nodeName": "Manual Trigger",
+        "message": "Node \"Manual Trigger\" succeeded in 0ms.",
+        "data": {
+          "topic": "Interstellar 10th Anniversary IMAX Re-release",
+          "platform": "instagram",
+          "audience": "sci-fi cinema enthusiasts",
+          "approved": true,
+          "_trigger": {
+            "type": "manual_trigger",
+            "triggeredAt": "2026-12-04T01:55:28.795Z"
+          }
+        }
+      }
+    ],
+    "currentNodeId": "node_trigger_1"
+  },
+  {
+    "id": "exec_e3d181800490",
+    "workflowId": "wf_instagram_reel_agent",
+    "workflowName": "Instagram Reel Autonomous Agent Pipeline",
+    "triggerType": "manual",
+    "status": "completed",
+    "startedAt": "2026-12-04T01:54:32.457Z",
+    "variables": {
+      "core_hook": "10 years later, Interstellar is back in IMAX—and you don't want to miss Gargantua on the biggest screen possible.",
+      "latestSocialPlan": {
+        "platform": "instagram",
+        "topic": "Interstellar 10th Anniversary IMAX Re-release",
+        "hook": "10 years later, Interstellar is back in IMAX—and you don't want to miss Gargantua on the biggest screen possible.",
+        "caption": "Ten years ago, Christopher Nolan took us beyond the stars. Now, Interstellar returns to IMAX theaters for its 10th anniversary! Experience Hans Zimmer's iconic score and breathtaking 70mm visuals the way they were meant to be seen. Grab your tickets before they vanish into a black hole.",
+        "hashtags": [
+          "#Interstellar",
+          "#Interstellar10thAnniversary",
+          "#IMAX",
+          "#ChristopherNolan",
+          "#SciFiCinema",
+          "#HansZimmer",
+          "#MovieReRelease"
+        ],
+        "seoKeywords": [
+          "Interstellar 10th Anniversary IMAX",
+          "Interstellar IMAX re-release",
+          "Christopher Nolan Interstellar",
+          "Interstellar 70mm IMAX",
+          "sci-fi cinema"
+        ],
+        "createdAt": "2026-12-04T01:54:43.508Z"
+      }
+    },
+    "nodeResults": {
+      "node_trigger_1": {
+        "nodeId": "node_trigger_1",
+        "nodeName": "Manual Trigger",
+        "nodeType": "manual_trigger",
+        "status": "success",
+        "startedAt": "2026-12-04T01:54:32.460Z",
+        "attempts": 1,
+        "input": {},
+        "finishedAt": "2026-12-04T01:54:32.462Z",
+        "durationMs": 2,
+        "output": {
+          "topic": "Interstellar 10th Anniversary IMAX Re-release",
+          "platform": "instagram",
+          "audience": "sci-fi cinema enthusiasts",
+          "approved": true,
+          "_trigger": {
+            "type": "manual_trigger",
+            "triggeredAt": "2026-12-04T01:54:32.462Z"
+          }
+        }
+      },
+      "node_agent_1": {
+        "nodeId": "node_agent_1",
+        "nodeName": "Autonomous Content Agent",
+        "nodeType": "ai_agent",
+        "status": "success",
+        "startedAt": "2026-12-04T01:54:32.464Z",
+        "attempts": 1,
+        "input": {
+          "topic": "Interstellar 10th Anniversary IMAX Re-release",
+          "platform": "instagram",
+          "audience": "sci-fi cinema enthusiasts",
+          "approved": true,
+          "_trigger": {
+            "type": "manual_trigger",
+            "triggeredAt": "2026-12-04T01:54:32.462Z"
+          }
+        },
+        "finishedAt": "2026-12-04T01:54:46.246Z",
+        "durationMs": 13782,
+        "output": {
+          "topic": "Interstellar 10th Anniversary IMAX Re-release",
+          "hook": "10 years later, Interstellar is back in IMAX—and you don't want to miss Gargantua on the biggest screen possible.",
+          "caption": "Ten years ago, Christopher Nolan took us beyond the stars. Now, Interstellar returns to IMAX theaters for its 10th anniversary! Experience Hans Zimmer's iconic score and breathtaking 70mm visuals the way they were meant to be seen. Grab your tickets before they vanish into a black hole.",
+          "hashtags": [
+            "#Interstellar",
+            "#Interstellar10thAnniversary",
+            "#IMAX",
+            "#ChristopherNolan",
+            "#SciFiCinema",
+            "#HansZimmer",
+            "#MovieReRelease"
+          ],
+          "seoKeywords": [
+            "Interstellar 10th Anniversary IMAX",
+            "Interstellar IMAX re-release",
+            "Christopher Nolan Interstellar",
+            "Interstellar 70mm IMAX",
+            "sci-fi cinema"
+          ],
+          "readyForPublish": true,
+          "_agentMeta": {
+            "model": "gemini-4-hydrogen",
+            "stepsExecuted": 4,
+            "toolsUsed": [
+              "web_search",
+              "set_variable",
+              "create_social_plan"
+            ]
+          }
+        },
+        "agentTrace": [
+          {
+            "step": 1,
+            "toolName": "web_search",
+            "toolArgs": {
+              "query": "Interstellar 10th Anniversary IMAX Re-release"
+            },
+            "error": "{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\"status\":\"RESOURCE_EXHAUSTED\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://aistudio.google.com/docs/rate-limits\"}]}]}}",
+            "timestamp": "2026-12-04T01:54:39.137Z"
+          },
+          {
+            "step": 2,
+            "toolName": "set_variable",
+            "toolArgs": {
+              "value": "10 years later, Interstellar is back in IMAX—and you don't want to miss Gargantua on the biggest screen possible.",
+              "key": "core_hook"
+            },
+            "toolResult": {
+              "stored": true,
+              "key": "core_hook",
+              "value": "10 years later, Interstellar is back in IMAX—and you don't want to miss Gargantua on the biggest screen possible."
+            },
+            "timestamp": "2026-12-04T01:54:43.508Z"
+          },
+          {
+            "step": 2,
+            "toolName": "create_social_plan",
+            "toolArgs": {
+              "hook": "10 years later, Interstellar is back in IMAX—and you don't want to miss Gargantua on the biggest screen possible.",
+              "seoKeywords": [
+                "Interstellar 10th Anniversary IMAX",
+                "Interstellar IMAX re-release",
+                "Christopher Nolan Interstellar",
+                "Interstellar 70mm IMAX",
+                "sci-fi cinema"
+              ],
+              "platform": "instagram",
+              "topic": "Interstellar 10th Anniversary IMAX Re-release",
+              "hashtags": [
+                "#Interstellar",
+                "#Interstellar10thAnniversary",
+                "#IMAX",
+                "#ChristopherNolan",
+                "#SciFiCinema",
+                "#HansZimmer",
+                "#MovieReRelease"
+              ],
+              "caption": "Ten years ago, Christopher Nolan took us beyond the stars. Now, Interstellar returns to IMAX theaters for its 10th anniversary! Experience Hans Zimmer's iconic score and breathtaking 70mm visuals the way they were meant to be seen. Grab your tickets before they vanish into a black hole."
+            },
+            "toolResult": {
+              "status": "plan_assembled",
+              "plan": {
+                "platform": "instagram",
+                "topic": "Interstellar 10th Anniversary IMAX Re-release",
+                "hook": "10 years later, Interstellar is back in IMAX—and you don't want to miss Gargantua on the biggest screen possible.",
+                "caption": "Ten years ago, Christopher Nolan took us beyond the stars. Now, Interstellar returns to IMAX theaters for its 10th anniversary! Experience Hans Zimmer's iconic score and breathtaking 70mm visuals the way they were meant to be seen. Grab your tickets before they vanish into a black hole.",
+                "hashtags": [
+                  "#Interstellar",
+                  "#Interstellar10thAnniversary",
+                  "#IMAX",
+                  "#ChristopherNolan",
+                  "#SciFiCinema",
+                  "#HansZimmer",
+                  "#MovieReRelease"
+                ],
+                "seoKeywords": [
+                  "Interstellar 10th Anniversary IMAX",
+                  "Interstellar IMAX re-release",
+                  "Christopher Nolan Interstellar",
+                  "Interstellar 70mm IMAX",
+                  "sci-fi cinema"
+                ],
+                "createdAt": "2026-12-04T01:54:43.508Z"
+              }
+            },
+            "timestamp": "2026-12-04T01:54:43.508Z"
+          },
+          {
+            "step": 3,
+            "thought": "{\n  \"topic\": \"Interstellar 10th Anniversary IMAX Re-release\",\n  \"hook\": \"10 years later, Interstellar is back in IMAX—and you don't want to miss Gargantua on the biggest screen possible.\",\n  \"caption\": \"Ten years ago, Christopher Nolan took us beyond the stars. Now, Interstellar returns to IMAX theaters for its 10th anniversary! Experience Hans Zimmer's iconic score and breathtaking 70mm visuals the way they were meant to be seen. Grab your tickets before they vanish into a black hole.\",\n  \"hash",
+            "timestamp": "2026-12-04T01:54:46.245Z"
+          }
+        ]
+      },
+      "node_if_1": {
+        "nodeId": "node_if_1",
+        "nodeName": "Ready Check (IF / ELSE)",
+        "nodeType": "if_else",
+        "status": "success",
+        "startedAt": "2026-12-04T01:54:46.249Z",
+        "attempts": 1,
+        "input": {
+          "topic": "Interstellar 10th Anniversary IMAX Re-release",
+          "hook": "10 years later, Interstellar is back in IMAX—and you don't want to miss Gargantua on the biggest screen possible.",
+          "caption": "Ten years ago, Christopher Nolan took us beyond the stars. Now, Interstellar returns to IMAX theaters for its 10th anniversary! Experience Hans Zimmer's iconic score and breathtaking 70mm visuals the way they were meant to be seen. Grab your tickets before they vanish into a black hole.",
+          "hashtags": [
+            "#Interstellar",
+            "#Interstellar10thAnniversary",
+            "#IMAX",
+            "#ChristopherNolan",
+            "#SciFiCinema",
+            "#HansZimmer",
+            "#MovieReRelease"
+          ],
+          "seoKeywords": [
+            "Interstellar 10th Anniversary IMAX",
+            "Interstellar IMAX re-release",
+            "Christopher Nolan Interstellar",
+            "Interstellar 70mm IMAX",
+            "sci-fi cinema"
+          ],
+          "readyForPublish": true,
+          "_agentMeta": {
+            "model": "gemini-4-hydrogen",
+            "stepsExecuted": 4,
+            "toolsUsed": [
+              "web_search",
+              "set_variable",
+              "create_social_plan"
+            ]
+          }
+        },
+        "finishedAt": "2026-12-04T01:54:46.250Z",
+        "durationMs": 1,
+        "output": {
+          "topic": "Interstellar 10th Anniversary IMAX Re-release",
+          "hook": "10 years later, Interstellar is back in IMAX—and you don't want to miss Gargantua on the biggest screen possible.",
+          "caption": "Ten years ago, Christopher Nolan took us beyond the stars. Now, Interstellar returns to IMAX theaters for its 10th anniversary! Experience Hans Zimmer's iconic score and breathtaking 70mm visuals the way they were meant to be seen. Grab your tickets before they vanish into a black hole.",
+          "hashtags": [
+            "#Interstellar",
+            "#Interstellar10thAnniversary",
+            "#IMAX",
+            "#ChristopherNolan",
+            "#SciFiCinema",
+            "#HansZimmer",
+            "#MovieReRelease"
+          ],
+          "seoKeywords": [
+            "Interstellar 10th Anniversary IMAX",
+            "Interstellar IMAX re-release",
+            "Christopher Nolan Interstellar",
+            "Interstellar 70mm IMAX",
+            "sci-fi cinema"
+          ],
+          "readyForPublish": true,
+          "_agentMeta": {
+            "model": "gemini-4-hydrogen",
+            "stepsExecuted": 4,
+            "toolsUsed": [
+              "web_search",
+              "set_variable",
+              "create_social_plan"
+            ]
+          },
+          "_condition": {
+            "left": true,
+            "operator": "is_truthy",
+            "right": "",
+            "result": true
+          }
+        },
+        "branchTaken": [
+          "true"
+        ]
+      },
+      "node_save_1": {
+        "nodeId": "node_save_1",
+        "nodeName": "Save Reel Brief",
+        "nodeType": "save_data",
+        "status": "success",
+        "startedAt": "2026-12-04T01:54:46.256Z",
+        "attempts": 1,
+        "input": {
+          "topic": "Interstellar 10th Anniversary IMAX Re-release",
+          "hook": "10 years later, Interstellar is back in IMAX—and you don't want to miss Gargantua on the biggest screen possible.",
+          "caption": "Ten years ago, Christopher Nolan took us beyond the stars. Now, Interstellar returns to IMAX theaters for its 10th anniversary! Experience Hans Zimmer's iconic score and breathtaking 70mm visuals the way they were meant to be seen. Grab your tickets before they vanish into a black hole.",
+          "hashtags": [
+            "#Interstellar",
+            "#Interstellar10thAnniversary",
+            "#IMAX",
+            "#ChristopherNolan",
+            "#SciFiCinema",
+            "#HansZimmer",
+            "#MovieReRelease"
+          ],
+          "seoKeywords": [
+            "Interstellar 10th Anniversary IMAX",
+            "Interstellar IMAX re-release",
+            "Christopher Nolan Interstellar",
+            "Interstellar 70mm IMAX",
+            "sci-fi cinema"
+          ],
+          "readyForPublish": true,
+          "_agentMeta": {
+            "model": "gemini-4-hydrogen",
+            "stepsExecuted": 4,
+            "toolsUsed": [
+              "web_search",
+              "set_variable",
+              "create_social_plan"
+            ]
+          },
+          "_condition": {
+            "left": true,
+            "operator": "is_truthy",
+            "right": "",
+            "result": true
+          }
+        },
+        "finishedAt": "2026-12-04T01:54:46.265Z",
+        "durationMs": 10,
+        "output": {
+          "saved": true,
+          "recordId": "rec_71a097856915",
+          "collection": "instagram_reels",
+          "key": "Interstellar 10th Anniversary IMAX Re-release",
+          "createdAt": "2026-12-04T01:54:46.260Z",
+          "data": {
+            "topic": "Interstellar 10th Anniversary IMAX Re-release",
+            "hook": "10 years later, Interstellar is back in IMAX—and you don't want to miss Gargantua on the biggest screen possible.",
+            "caption": "Ten years ago, Christopher Nolan took us beyond the stars. Now, Interstellar returns to IMAX theaters for its 10th anniversary! Experience Hans Zimmer's iconic score and breathtaking 70mm visuals the way they were meant to be seen. Grab your tickets before they vanish into a black hole.",
+            "hashtags": [
+              "#Interstellar",
+              "#Interstellar10thAnniversary",
+              "#IMAX",
+              "#ChristopherNolan",
+              "#SciFiCinema",
+              "#HansZimmer",
+              "#MovieReRelease"
+            ],
+            "seoKeywords": [
+              "Interstellar 10th Anniversary IMAX",
+              "Interstellar IMAX re-release",
+              "Christopher Nolan Interstellar",
+              "Interstellar 70mm IMAX",
+              "sci-fi cinema"
+            ],
+            "readyForPublish": true,
+            "_agentMeta": {
+              "model": "gemini-4-hydrogen",
+              "stepsExecuted": 4,
+              "toolsUsed": [
+                "web_search",
+                "set_variable",
+                "create_social_plan"
+              ]
+            },
+            "_condition": {
+              "left": true,
+              "operator": "is_truthy",
+              "right": "",
+              "result": true
+            }
+          }
+        }
+      },
+      "node_notify_1": {
+        "nodeId": "node_notify_1",
+        "nodeName": "Notify Creator",
+        "nodeType": "send_notification",
+        "status": "success",
+        "startedAt": "2026-12-04T01:54:46.256Z",
+        "attempts": 1,
+        "input": {
+          "topic": "Interstellar 10th Anniversary IMAX Re-release",
+          "hook": "10 years later, Interstellar is back in IMAX—and you don't want to miss Gargantua on the biggest screen possible.",
+          "caption": "Ten years ago, Christopher Nolan took us beyond the stars. Now, Interstellar returns to IMAX theaters for its 10th anniversary! Experience Hans Zimmer's iconic score and breathtaking 70mm visuals the way they were meant to be seen. Grab your tickets before they vanish into a black hole.",
+          "hashtags": [
+            "#Interstellar",
+            "#Interstellar10thAnniversary",
+            "#IMAX",
+            "#ChristopherNolan",
+            "#SciFiCinema",
+            "#HansZimmer",
+            "#MovieReRelease"
+          ],
+          "seoKeywords": [
+            "Interstellar 10th Anniversary IMAX",
+            "Interstellar IMAX re-release",
+            "Christopher Nolan Interstellar",
+            "Interstellar 70mm IMAX",
+            "sci-fi cinema"
+          ],
+          "readyForPublish": true,
+          "_agentMeta": {
+            "model": "gemini-4-hydrogen",
+            "stepsExecuted": 4,
+            "toolsUsed": [
+              "web_search",
+              "set_variable",
+              "create_social_plan"
+            ]
+          },
+          "_condition": {
+            "left": true,
+            "operator": "is_truthy",
+            "right": "",
+            "result": true
+          }
+        },
+        "finishedAt": "2026-12-04T01:54:46.257Z",
+        "durationMs": 1,
+        "output": {
+          "notified": true,
+          "title": "Instagram Reel Brief Ready",
+          "message": "Hook: 10 years later, Interstellar is back in IMAX—and you don't want to miss Gargantua on the biggest screen possible. | Topic: Interstellar 10th Anniversary IMAX Re-release",
+          "severity": "success",
+          "sentAt": "2026-12-04T01:54:46.257Z"
+        }
+      }
+    },
+    "logs": [
+      {
+        "id": "log_06bbf96a87",
+        "timestamp": "2026-12-04T01:54:32.457Z",
+        "level": "info",
+        "message": "Started workflow \"Instagram Reel Autonomous Agent Pipeline\" (manual)."
+      },
+      {
+        "id": "log_2d86d14b14",
+        "timestamp": "2026-12-04T01:54:32.460Z",
+        "level": "info",
+        "nodeId": "node_trigger_1",
+        "nodeName": "Manual Trigger",
+        "message": "Executing \"Manual Trigger\" (manual_trigger)..."
+      },
+      {
+        "id": "log_a266044202",
+        "timestamp": "2026-12-04T01:54:32.462Z",
+        "level": "success",
+        "nodeId": "node_trigger_1",
+        "nodeName": "Manual Trigger",
+        "message": "Node \"Manual Trigger\" succeeded in 2ms.",
+        "data": {
+          "topic": "Interstellar 10th Anniversary IMAX Re-release",
+          "platform": "instagram",
+          "audience": "sci-fi cinema enthusiasts",
+          "approved": true,
+          "_trigger": {
+            "type": "manual_trigger",
+            "triggeredAt": "2026-12-04T01:54:32.462Z"
+          }
+        }
+      },
+      {
+        "id": "log_097be51a8e",
+        "timestamp": "2026-12-04T01:54:32.464Z",
+        "level": "info",
+        "nodeId": "node_agent_1",
+        "nodeName": "Autonomous Content Agent",
+        "message": "Executing \"Autonomous Content Agent\" (ai_agent)..."
+      },
+      {
+        "id": "log_ebcba1fd32",
+        "timestamp": "2026-12-04T01:54:39.137Z",
+        "level": "warn",
+        "nodeId": "node_agent_1",
+        "nodeName": "Autonomous Content Agent",
+        "message": "Agent step 1: called tool \"web_search\"",
+        "data": {
+          "step": 1,
+          "toolName": "web_search",
+          "toolArgs": {
+            "query": "Interstellar 10th Anniversary IMAX Re-release"
+          },
+          "error": "{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\"status\":\"RESOURCE_EXHAUSTED\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.Help\",\"links\":[{\"description\":\"Learn more about Gemini API quotas\",\"url\":\"https://aistudio.google.com/docs/rate-limits\"}]}]}}",
+          "timestamp": "2026-12-04T01:54:39.137Z"
+        }
+      },
+      {
+        "id": "log_fbe04c56d5",
+        "timestamp": "2026-12-04T01:54:43.508Z",
+        "level": "info",
+        "nodeId": "node_agent_1",
+        "nodeName": "Autonomous Content Agent",
+        "message": "Agent step 2: called tool \"set_variable\"",
+        "data": {
+          "step": 2,
+          "toolName": "set_variable",
+          "toolArgs": {
+            "value": "10 years later, Interstellar is back in IMAX—and you don't want to miss Gargantua on the biggest screen possible.",
+            "key": "core_hook"
+          },
+          "toolResult": {
+            "stored": true,
+            "key": "core_hook",
+            "value": "10 years later, Interstellar is back in IMAX—and you don't want to miss Gargantua on the biggest screen possible."
+          },
+          "timestamp": "2026-12-04T01:54:43.508Z"
+        }
+      },
+      {
+        "id": "log_828249c5d0",
+        "timestamp": "2026-12-04T01:54:43.508Z",
+        "level": "info",
+        "nodeId": "node_agent_1",
+        "nodeName": "Autonomous Content Agent",
+        "message": "Agent step 2: called tool \"create_social_plan\"",
+        "data": {
+          "step": 2,
+          "toolName": "create_social_plan",
+          "toolArgs": {
+            "hook": "10 years later, Interstellar is back in IMAX—and you don't want to miss Gargantua on the biggest screen possible.",
+            "seoKeywords": [
+              "Interstellar 10th Anniversary IMAX",
+              "Interstellar IMAX re-release",
+              "Christopher Nolan Interstellar",
+              "Interstellar 70mm IMAX",
+              "sci-fi cinema"
+            ],
+            "platform": "instagram",
+            "topic": "Interstellar 10th Anniversary IMAX Re-release",
+            "hashtags": [
+              "#Interstellar",
+              "#Interstellar10thAnniversary",
+              "#IMAX",
+              "#ChristopherNolan",
+              "#SciFiCinema",
+              "#HansZimmer",
+              "#MovieReRelease"
+            ],
+            "caption": "Ten years ago, Christopher Nolan took us beyond the stars. Now, Interstellar returns to IMAX theaters for its 10th anniversary! Experience Hans Zimmer's iconic score and breathtaking 70mm visuals the way they were meant to be seen. Grab your tickets before they vanish into a black hole."
+          },
+          "toolResult": {
+            "status": "plan_assembled",
+            "plan": {
+              "platform": "instagram",
+              "topic": "Interstellar 10th Anniversary IMAX Re-release",
+              "hook": "10 years later, Interstellar is back in IMAX—and you don't want to miss Gargantua on the biggest screen possible.",
+              "caption": "Ten years ago, Christopher Nolan took us beyond the stars. Now, Interstellar returns to IMAX theaters for its 10th anniversary! Experience Hans Zimmer's iconic score and breathtaking 70mm visuals the way they were meant to be seen. Grab your tickets before they vanish into a black hole.",
+              "hashtags": [
+                "#Interstellar",
+                "#Interstellar10thAnniversary",
+                "#IMAX",
+                "#ChristopherNolan",
+                "#SciFiCinema",
+                "#HansZimmer",
+                "#MovieReRelease"
+              ],
+              "seoKeywords": [
+                "Interstellar 10th Anniversary IMAX",
+                "Interstellar IMAX re-release",
+                "Christopher Nolan Interstellar",
+                "Interstellar 70mm IMAX",
+                "sci-fi cinema"
+              ],
+              "createdAt": "2026-12-04T01:54:43.508Z"
+            }
+          },
+          "timestamp": "2026-12-04T01:54:43.508Z"
+        }
+      },
+      {
+        "id": "log_7b65d3a163",
+        "timestamp": "2026-12-04T01:54:46.245Z",
+        "level": "info",
+        "nodeId": "node_agent_1",
+        "nodeName": "Autonomous Content Agent",
+        "message": "Agent step 3: finalized response",
+        "data": {
+          "step": 3,
+          "thought": "{\n  \"topic\": \"Interstellar 10th Anniversary IMAX Re-release\",\n  \"hook\": \"10 years later, Interstellar is back in IMAX—and you don't want to miss Gargantua on the biggest screen possible.\",\n  \"caption\": \"Ten years ago, Christopher Nolan took us beyond the stars. Now, Interstellar returns to IMAX theaters for its 10th anniversary! Experience Hans Zimmer's iconic score and breathtaking 70mm visuals the way they were meant to be seen. Grab your tickets before they vanish into a black hole.\",\n  \"hash",
+          "timestamp": "2026-12-04T01:54:46.245Z"
+        }
+      },
+      {
+        "id": "log_b7f3521cf5",
+        "timestamp": "2026-12-04T01:54:46.246Z",
+        "level": "success",
+        "nodeId": "node_agent_1",
+        "nodeName": "Autonomous Content Agent",
+        "message": "Node \"Autonomous Content Agent\" succeeded in 13782ms.",
+        "data": {
+          "topic": "Interstellar 10th Anniversary IMAX Re-release",
+          "hook": "10 years later, Interstellar is back in IMAX—and you don't want to miss Gargantua on the biggest screen possible.",
+          "caption": "Ten years ago, Christopher Nolan took us beyond the stars. Now, Interstellar returns to IMAX theaters for its 10th anniversary! Experience Hans Zimmer's iconic score and breathtaking 70mm visuals the way they were meant to be seen. Grab your tickets before they vanish into a black hole.",
+          "hashtags": [
+            "#Interstellar",
+            "#Interstellar10thAnniversary",
+            "#IMAX",
+            "#ChristopherNolan",
+            "#SciFiCinema",
+            "#HansZimmer",
+            "#MovieReRelease"
+          ],
+          "seoKeywords": [
+            "Interstellar 10th Anniversary IMAX",
+            "Interstellar IMAX re-release",
+            "Christopher Nolan Interstellar",
+            "Interstellar 70mm IMAX",
+            "sci-fi cinema"
+          ],
+          "readyForPublish": true,
+          "_agentMeta": {
+            "model": "gemini-4-hydrogen",
+            "stepsExecuted": 4,
+            "toolsUsed": [
+              "web_search",
+              "set_variable",
+              "create_social_plan"
+            ]
+          }
+        }
+      },
+      {
+        "id": "log_fd6acdb217",
+        "timestamp": "2026-12-04T01:54:46.249Z",
+        "level": "info",
+        "nodeId": "node_if_1",
+        "nodeName": "Ready Check (IF / ELSE)",
+        "message": "Executing \"Ready Check (IF / ELSE)\" (if_else)..."
+      },
+      {
+        "id": "log_c378c60a18",
+        "timestamp": "2026-12-04T01:54:46.250Z",
+        "level": "success",
+        "nodeId": "node_if_1",
+        "nodeName": "Ready Check (IF / ELSE)",
+        "message": "Node \"Ready Check (IF / ELSE)\" succeeded in 1ms.",
+        "data": {
+          "topic": "Interstellar 10th Anniversary IMAX Re-release",
+          "hook": "10 years later, Interstellar is back in IMAX—and you don't want to miss Gargantua on the biggest screen possible.",
+          "caption": "Ten years ago, Christopher Nolan took us beyond the stars. Now, Interstellar returns to IMAX theaters for its 10th anniversary! Experience Hans Zimmer's iconic score and breathtaking 70mm visuals the way they were meant to be seen. Grab your tickets before they vanish into a black hole.",
+          "hashtags": [
+            "#Interstellar",
+            "#Interstellar10thAnniversary",
+            "#IMAX",
+            "#ChristopherNolan",
+            "#SciFiCinema",
+            "#HansZimmer",
+            "#MovieReRelease"
+          ],
+          "seoKeywords": [
+            "Interstellar 10th Anniversary IMAX",
+            "Interstellar IMAX re-release",
+            "Christopher Nolan Interstellar",
+            "Interstellar 70mm IMAX",
+            "sci-fi cinema"
+          ],
+          "readyForPublish": true,
+          "_agentMeta": {
+            "model": "gemini-4-hydrogen",
+            "stepsExecuted": 4,
+            "toolsUsed": [
+              "web_search",
+              "set_variable",
+              "create_social_plan"
+            ]
+          },
+          "_condition": {
+            "left": true,
+            "operator": "is_truthy",
+            "right": "",
+            "result": true
+          }
+        }
+      },
+      {
+        "id": "log_c485eb4c12",
+        "timestamp": "2026-12-04T01:54:46.256Z",
+        "level": "info",
+        "nodeId": "node_save_1",
+        "nodeName": "Save Reel Brief",
+        "message": "Executing \"Save Reel Brief\" (save_data)..."
+      },
+      {
+        "id": "log_6e9a1d5e10",
+        "timestamp": "2026-12-04T01:54:46.257Z",
+        "level": "info",
+        "nodeId": "node_notify_1",
+        "nodeName": "Notify Creator",
+        "message": "Executing \"Notify Creator\" (send_notification)..."
+      },
+      {
+        "id": "log_6ce01fdbb4",
+        "timestamp": "2026-12-04T01:54:46.257Z",
+        "level": "success",
+        "nodeId": "node_notify_1",
+        "nodeName": "Notify Creator",
+        "message": "[Notification] Instagram Reel Brief Ready — Hook: 10 years later, Interstellar is back in IMAX—and you don't want to miss Gargantua on the biggest screen possible. | Topic: Interstellar 10th Anniversary IMAX Re-release"
+      },
+      {
+        "id": "log_ea824d02fe",
+        "timestamp": "2026-12-04T01:54:46.257Z",
+        "level": "success",
+        "nodeId": "node_notify_1",
+        "nodeName": "Notify Creator",
+        "message": "Node \"Notify Creator\" succeeded in 1ms.",
+        "data": {
+          "notified": true,
+          "title": "Instagram Reel Brief Ready",
+          "message": "Hook: 10 years later, Interstellar is back in IMAX—and you don't want to miss Gargantua on the biggest screen possible. | Topic: Interstellar 10th Anniversary IMAX Re-release",
+          "severity": "success",
+          "sentAt": "2026-12-04T01:54:46.257Z"
+        }
+      },
+      {
+        "id": "log_04c095823b",
+        "timestamp": "2026-12-04T01:54:46.266Z",
+        "level": "success",
+        "nodeId": "node_save_1",
+        "nodeName": "Save Reel Brief",
+        "message": "Node \"Save Reel Brief\" succeeded in 10ms.",
+        "data": {
+          "saved": true,
+          "recordId": "rec_71a097856915",
+          "collection": "instagram_reels",
+          "key": "Interstellar 10th Anniversary IMAX Re-release",
+          "createdAt": "2026-12-04T01:54:46.260Z",
+          "data": {
+            "topic": "Interstellar 10th Anniversary IMAX Re-release",
+            "hook": "10 years later, Interstellar is back in IMAX—and you don't want to miss Gargantua on the biggest screen possible.",
+            "caption": "Ten years ago, Christopher Nolan took us beyond the stars. Now, Interstellar returns to IMAX theaters for its 10th anniversary! Experience Hans Zimmer's iconic score and breathtaking 70mm visuals the way they were meant to be seen. Grab your tickets before they vanish into a black hole.",
+            "hashtags": [
+              "#Interstellar",
+              "#Interstellar10thAnniversary",
+              "#IMAX",
+              "#ChristopherNolan",
+              "#SciFiCinema",
+              "#HansZimmer",
+              "#MovieReRelease"
+            ],
+            "seoKeywords": [
+              "Interstellar 10th Anniversary IMAX",
+              "Interstellar IMAX re-release",
+              "Christopher Nolan Interstellar",
+              "Interstellar 70mm IMAX",
+              "sci-fi cinema"
+            ],
+            "readyForPublish": true,
+            "_agentMeta": {
+              "model": "gemini-4-hydrogen",
+              "stepsExecuted": 4,
+              "toolsUsed": [
+                "web_search",
+                "set_variable",
+                "create_social_plan"
+              ]
+            },
+            "_condition": {
+              "left": true,
+              "operator": "is_truthy",
+              "right": "",
+              "result": true
+            }
+          }
+        }
+      },
+      {
+        "id": "log_386b8f7f25",
+        "timestamp": "2026-12-04T01:54:46.270Z",
+        "level": "success",
+        "message": "Workflow \"Instagram Reel Autonomous Agent Pipeline\" finished with status: completed (13813ms)."
+      }
+    ],
+    "finishedAt": "2026-12-04T01:54:46.270Z",
+    "durationMs": 13813
+  }
+]

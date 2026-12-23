@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis Social AI V5.0",
+  "description": "Real n8n-style workflow automation platform and autonomous AI agent engine with persistent storage, Gemini tool execution, and real external integrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,264 @@
+[
+  {
+    "id": "wf_9aczgft",
+    "name": "Untitled Workflow 3",
+    "description": "Created in Jarvis Social AI V5.0",
+    "enabled": false,
+    "nodes": [
+      {
+        "id": "node_5dfqns2",
+        "type": "manual_trigger",
+        "name": "Manual Trigger",
+        "position": {
+          "x": 64,
+          "y": 170
+        },
+        "config": {
+          "payload": "{\n  \"topic\": \"Upcoming sci-fi movies 2026\",\n  \"platform\": \"instagram\",\n  \"audience\": \"film enthusiasts\"\n}"
+        }
+      }
+    ],
+    "edges": [],
+    "settings": {
+      "timeoutMs": 120000,
+      "maxSteps": 100,
+      "saveExecutionData": true,
+      "webhookSecret": "",
+      "timezone": "UTC"
+    },
+    "createdAt": "2026-12-04T01:57:03.356Z",
+    "updatedAt": "2026-12-04T01:57:03.364Z"
+  },
+  {
+    "id": "wf_instagram_reel_agent",
+    "name": "Instagram Reel Autonomous Agent Pipeline",
+    "description": "End-to-end autonomous workflow: researches movie topics with real Gemini tools, validates readiness with IF/ELSE, and runs two parallel downstream branches.",
+    "enabled": false,
+    "createdAt": "2026-12-04T01:54:04.496Z",
+    "updatedAt": "2026-12-04T01:54:04.496Z",
+    "settings": {
+      "timeoutMs": 120000,
+      "maxSteps": 50,
+      "saveExecutionData": true
+    },
+    "nodes": [
+      {
+        "id": "node_trigger_1",
+        "type": "manual_trigger",
+        "name": "Manual Trigger",
+        "position": {
+          "x": 36,
+          "y": 170
+        },
+        "config": {
+          "payload": "{\n  \"topic\": \"Interstellar 10th Anniversary IMAX Re-release\",\n  \"platform\": \"instagram\",\n  \"audience\": \"sci-fi cinema enthusiasts\",\n  \"approved\": true\n}"
+        }
+      },
+      {
+        "id": "node_agent_1",
+        "type": "ai_agent",
+        "name": "Autonomous Content Agent",
+        "position": {
+          "x": 344,
+          "y": 170
+        },
+        "config": {
+          "model": "gemini-4-hydrogen",
+          "objective": "Research {{ $json.topic }} using web_search, store the core hook in workflow variables with set_variable, and output a JSON object containing topic, hook, caption, hashtags (array), seoKeywords (array), and readyForPublish (boolean true).",
+          "systemPrompt": "You are Jarvis Social AI. Always execute permitted tools to verify facts and store variables before producing the final structured JSON response.",
+          "enabledTools": [
+            "web_search",
+            "set_variable",
+            "create_social_plan"
+          ],
+          "maxIterations": 4,
+          "outputFormat": "json"
+        }
+      },
+      {
+        "id": "node_if_1",
+        "type": "if_else",
+        "name": "Ready Check (IF / ELSE)",
+        "position": {
+          "x": 652,
+          "y": 170
+        },
+        "config": {
+          "leftValue": "{{ $json.readyForPublish }}",
+          "operator": "is_truthy",
+          "rightValue": ""
+        }
+      },
+      {
+        "id": "node_save_1",
+        "type": "save_data",
+        "name": "Save Reel Brief",
+        "position": {
+          "x": 980,
+          "y": 40
+        },
+        "config": {
+          "collection": "instagram_reels",
+          "recordKey": "{{ $json.topic }}",
+          "dataExpression": ""
+        }
+      },
+      {
+        "id": "node_notify_1",
+        "type": "send_notification",
+        "name": "Notify Creator",
+        "position": {
+          "x": 980,
+          "y": 185
+        },
+        "config": {
+          "title": "Instagram Reel Brief Ready",
+          "message": "Hook: {{ $json.hook }} | Topic: {{ $json.topic }}",
+          "severity": "success"
+        }
+      },
+      {
+        "id": "node_end_reject",
+        "type": "end_workflow",
+        "name": "Needs Revision",
+        "position": {
+          "x": 980,
+          "y": 330
+        },
+        "config": {
+          "summaryLabel": "Held for manual revision"
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "edge_1",
+        "source": "node_trigger_1",
+        "sourceHandle": "main",
+        "target": "node_agent_1",
+        "targetHandle": "main"
+      },
+      {
+        "id": "edge_2",
+        "source": "node_agent_1",
+        "sourceHandle": "main",
+        "target": "node_if_1",
+        "targetHandle": "main"
+      },
+      {
+        "id": "edge_3",
+        "source": "node_if_1",
+        "sourceHandle": "true",
+        "target": "node_save_1",
+        "targetHandle": "main",
+        "label": "True"
+      },
+      {
+        "id": "edge_4",
+        "source": "node_if_1",
+        "sourceHandle": "true",
+        "target": "node_notify_1",
+        "targetHandle": "main",
+        "label": "True (Parallel)"
+      },
+      {
+        "id": "edge_5",
+        "source": "node_if_1",
+        "sourceHandle": "false",
+        "target": "node_end_reject",
+        "targetHandle": "main",
+        "label": "False"
+      }
+    ]
+  },
+  {
+    "id": "wf_youtube_studio_pipeline",
+    "name": "YouTube Video Research & Script Engine",
+    "description": "Researches a YouTube niche with live web search, produces a full script, SEO metadata, and thumbnail brief, and persists the package.",
+    "enabled": false,
+    "createdAt": "2026-12-04T01:54:04.496Z",
+    "updatedAt": "2026-12-04T01:54:04.496Z",
+    "settings": {
+      "timeoutMs": 120000,
+      "maxSteps": 50,
+      "saveExecutionData": true
+    },
+    "nodes": [
+      {
+        "id": "yt_trigger_1",
+        "type": "manual_trigger",
+        "name": "Manual Trigger",
+        "position": {
+          "x": 60,
+          "y": 160
+        },
+        "config": {
+          "payload": "{\n  \"topic\": \"How Practical Effects Beat CGI in Modern Cinema\",\n  \"channelStyle\": \"Video Essay\"\n}"
+        }
+      },
+      {
+        "id": "yt_research_1",
+        "type": "youtube",
+        "name": "YouTube Topic Research",
+        "position": {
+          "x": 380,
+          "y": 160
+        },
+        "config": {
+          "operation": "research_topic",
+          "topic": "{{ $json.topic }}"
+        }
+      },
+      {
+        "id": "yt_package_1",
+        "type": "youtube",
+        "name": "YouTube Script & SEO Pack",
+        "position": {
+          "x": 700,
+          "y": 160
+        },
+        "config": {
+          "operation": "generate_video_package",
+          "topic": "{{ $json.topic }}"
+        }
+      },
+      {
+        "id": "yt_save_1",
+        "type": "save_data",
+        "name": "Save YouTube Package",
+        "position": {
+          "x": 1020,
+          "y": 160
+        },
+        "config": {
+          "collection": "youtube_scripts",
+          "recordKey": "{{ $json.title }}",
+          "dataExpression": ""
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "yt_e1",
+        "source": "yt_trigger_1",
+        "sourceHandle": "main",
+        "target": "yt_research_1",
+        "targetHandle": "main"
+      },
+      {
+        "id": "yt_e2",
+        "source": "yt_research_1",
+        "sourceHandle": "main",
+        "target": "yt_package_1",
+        "targetHandle": "main"
+      },
+      {
+        "id": "yt_e3",
+        "source": "yt_package_1",
+        "sourceHandle": "main",
+        "target": "yt_save_1",
+        "targetHandle": "main"
+      }
+    ]
+  }
+]

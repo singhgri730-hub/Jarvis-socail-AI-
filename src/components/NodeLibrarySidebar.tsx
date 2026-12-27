@@ -208,6 +208,12 @@ export function NodeLibrarySidebar({
             key={node.type}
             type="button"
             onClick={() => onAddNodeFromLibrary(node.type)}
+            draggable
+            onDragStart={(event) => {
+              event.dataTransfer.effectAllowed = 'copy';
+              event.dataTransfer.setData('application/x-jarvis-node-type', node.type);
+              event.dataTransfer.setData('text/plain', node.type);
+            }}
             aria-label={`Add ${node.label} node`}
             className="w-full flex items-center gap-2.5 p-2 rounded-lg border border-transparent hover:border-[#243047] hover:bg-[#1A2234] text-left transition-colors group min-h-[44px]"
           >

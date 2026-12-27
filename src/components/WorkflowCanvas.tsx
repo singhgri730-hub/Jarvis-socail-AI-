@@ -14,7 +14,7 @@ import {
 } from 'lucide-react';
 import React, { useMemo, useRef, useState } from 'react';
 import { NODE_CATALOG_MAP } from '../shared/nodeCatalog';
-import { ExecutionRecord, WorkflowEdge, WorkflowNode } from '../shared/types';
+import { ExecutionRecord, NodeTypeId, WorkflowEdge, WorkflowNode } from '../shared/types';
 import { NODE_HEIGHT, NODE_WIDTH } from '../utils/graphLayout';
 import { NodeIcon } from './NodeIcon';
 
@@ -27,6 +27,7 @@ interface WorkflowCanvasProps {
   canRedo: boolean;
   onSelectNode: (id: string | null) => void;
   onMoveNode: (id: string, pos: { x: number; y: number }) => void;
+  onDropNodeFromLibrary: (type: NodeTypeId, pos: { x: number; y: number }) => void;
   onOpenAddFromPort: (sourceNodeId: string, sourceHandle: string, label: string) => void;
   onOpenInsertOnEdge: (edgeId: string) => void;
   onOpenAddTrigger: () => void;
@@ -57,6 +58,7 @@ export function WorkflowCanvas({
   canRedo,
   onSelectNode,
   onMoveNode,
+  onDropNodeFromLibrary,
   onOpenAddFromPort,
   onOpenInsertOnEdge,
   onOpenAddTrigger,
@@ -182,6 +184,22 @@ export function WorkflowCanvas({
         className="flex-1 overflow-auto relative"
         onPointerMove={handlePointerMove}
         onPointerUp={handlePointerUp}
+        onDragOver={(event) => {
+          if (event.dataTransfer.types.includes('application/x-jarvis-node-type')) {
+            event.preventDefault();
+            event.dataTransfer.dropEffect = 'copy';
+          }
+        }}
+        onDrop={(event) => {
+          const type = event.dataTransfer.getData('application/x-jarvis-node-type') ||
+            event.dataTransfer.getData('text/plain');
+          if (!type || !NODE_CATALOG_MAP[type as NodeTypeId]) return;
+          event.preventDefault();
+          const rect = event.currentTarget.getBoundingClientRect();
+          const x = Math.max(24, Math.round((event.clientX - rect.left + event.currentTarget.scrollLeft) / zoom - NODE_WIDTH / 2));
+          const y = Math.max(24, Math.round((event.clientY - rect.top + event.currentTarget.scrollTop) / zoom - NODE_HEIGHT / 2));
+          onDropNodeFromLibrary(type as NodeTypeId, { x, y });
+        }}
         onClick={(e) => {
           if (e.target === e.currentTarget) onSelectNode(null);
         }}

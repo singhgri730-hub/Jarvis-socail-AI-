@@ -720,6 +720,21 @@ export default function App() {
                 canUndo={undoStack.length > 0}
                 canRedo={redoStack.length > 0}
                 onSelectNode={(id) => setSelectedNodeId(id)}
+                onDropNodeFromLibrary={(type, pos) => {
+                  if (!activeWorkflow) return;
+                  const attachSource = selectedNodeId ?? activeWorkflow.nodes[activeWorkflow.nodes.length - 1]?.id;
+                  if (!attachSource) {
+                    const node = createWorkflowNode(type, activeWorkflow.nodes, pos);
+                    commitGraphChange((wf) => ({ nodes: [...wf.nodes, node], edges: wf.edges }), node.id);
+                  } else {
+                    const res = addNodeConnected(activeWorkflow.nodes, activeWorkflow.edges, type, attachSource, 'main');
+                    const nodes = res.nodes.map((node) =>
+                      node.id === res.newNode.id ? { ...node, position: pos } : node
+                    );
+                    commitGraphChange(() => ({ nodes, edges: res.edges }), res.newNode.id);
+                  }
+                  setMobileTab('canvas');
+                }}
                 onMoveNode={(id, pos) => {
                   setActiveWorkflow((prev) =>
                     prev
